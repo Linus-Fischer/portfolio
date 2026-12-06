@@ -183,3 +183,16 @@
   margin-top: 0;
   color: white;
 }
+@media (max-width: 700px) {
+  .gif-overlay {
+    padding: 0 20px;
+  }
+
+  .gif-title {
+    font-size: 40px;
+  }
+
+  .gif-subtitle {
+    font-size: 16px;
+  }
+}
