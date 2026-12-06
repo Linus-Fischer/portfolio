@@ -1,78 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Linus Fischer</title>
-  <link rel="stylesheet" href="global.styles.css" />
-  <link rel="stylesheet" href="index.styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About · Linus Fischer</title>
+  <meta name="description" content="About Linus Fischer, aerospace engineer, pilot and aspiring astronaut." />
+  <meta name="theme-color" content="#0b0c10" />
+  <meta property="og:title" content="About · Linus Fischer" />
+  <meta property="og:description" content="About Linus Fischer, aerospace engineer, pilot and aspiring astronaut." />
+  <meta property="og:image" content="https://linusfischer.com/images/poster-hotfire.jpg" />
   <link rel="icon" type="image/png" href="images/icon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap"
-    rel="stylesheet" />
+  <link rel="stylesheet" href="site.css" />
 </head>
-
 <body>
-  <div class="flex">
-    <div class="small-col">
-      <a href="index.html" class="home-icon">
-        <img src="images/plane.png" alt="Home" />
-      </a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/plane.png" alt="" width="32" height="32" />Linus Fischer</a>
+      <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Work</a></li>
+          <li><a href="rocket.html">Rocket</a></li>
+          <li><a href="plane.html">Airplane</a></li>
+          <li><a href="aboutme.html" aria-current="page">About</a></li>
+          <li><a href="experience.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-      <!-- Hero / Intro Section -->
-      <div class="hero">
-        <h1 class="hero-name">About Me</h1>
-        <p class="hero-description">
-          I'm Linus Fischer, an <u>aspiring astronaut</u> and aerospace engineer driven by a fascination with flight and
-          space exploration. My journey spans from building an RV-12iS aircraft in my garage to leading structural
-          design for a methalox rocket at UCI.
-          <br><br>
-          With hands-on manufacturing experience at SpaceX and Porsche, and research on carbon nanotubes, I’m committed
-          to shaping the next era of space-bound systems—both on the launch pad and beyond Earth’s orbit.
-          <a href="experience.html" class="resume-link"><u>My resume.</u></a>
-        </p>
-        <hr class="divider" />
-      </div>
-
-      <!-- Education / Skills / Highlights -->
-      <div class="resume">
-        <div class="resume-entry">
-          <div class="resume-date">University of California, Irvine</div>
-          <div class="resume-content">
-            <div class="resume-title">B.S. Aerospace Engineering</div>
-            <p class="resume-description">Coursework in fluids, structures, propulsion, controls, and CFD. Ongoing
-              research in lightweight composite materials for launch vehicles.</p>
+  <main>
+    <div class="wrap">
+      <section class="about-hero">
+        <div class="page-head-copy">
+          <p class="meta enter">About</p>
+          <h1 class="title enter">Aerospace engineer, pilot and aspiring astronaut</h1>
+          <div class="body enter">
+            <p>I'm Linus Fischer. Flight has pulled me along since I soloed at 16, from building an RV-12iS in my family's garage to leading the launch vehicle for a methalox rocket at UC Irvine.</p>
+            <p>I studied aerospace engineering at UCI and worked in manufacturing at SpaceX and Porsche, in aerodynamics at the German Aerospace Center and in nanotube research at Carbon Technology. Now I build drones at Anduril. I want to keep building the vehicles that take people further, and one day fly on one.</p>
+            <p><a href="experience.html">Read my resume</a></p>
           </div>
         </div>
-
-        <div class="resume-entry">
-          <div class="resume-date">Technical Skills</div>
-          <div class="resume-content">
-            <div class="resume-title">Tools & Languages</div>
-            <p class="resume-description">SolidWorks, Fusion 360, MATLAB, Python, ANSYS Fluent, Git, C++, Onshape, CNC
-              machining, FDM 3D printing, TIG welding.</p>
-          </div>
+        <div class="enter">
+          <div class="frame ratio-tall"><img src="images/IMG_0827.JPEG" alt="Linus standing beside a high-wing airplane on the ramp" /></div>
         </div>
+      </section>
 
-        <div class="resume-entry">
-          <div class="resume-date">Passions</div>
-          <div class="resume-content">
-            <div class="resume-title">Exploration & Design</div>
-            <p class="resume-description">Outside of engineering, I enjoy aerobatic flight, photography, long-distance
-              running, and designing minimalist web tools and portfolios.</p>
-          </div>
-        </div>
+      <section class="section flush">
+        <ul class="log">
+          <li>
+            <div class="split-text" style="padding: 24px 0">
+              <h2 class="h3">Education</h2>
+              <div class="body"><p style="margin: 0">B.S. in aerospace engineering, University of California, Irvine, with coursework in fluids, structures, propulsion, controls and CFD.</p></div>
+            </div>
+          </li>
+          <li>
+            <div class="split-text" style="padding: 24px 0">
+              <h2 class="h3">Tools</h2>
+              <div class="body"><p style="margin: 0">Siemens NX, SolidWorks, Fusion 360, Onshape, Nastran, COMSOL, ANSYS Fluent, MATLAB, Python, C++, CNC machining, 3D printing and TIG welding.</p></div>
+            </div>
+          </li>
+          <li>
+            <div class="split-text" style="padding: 24px 0">
+              <h2 class="h3">Languages</h2>
+              <div class="body"><p style="margin: 0">English and German.</p></div>
+            </div>
+          </li>
+          <li>
+            <div class="split-text" style="padding: 24px 0">
+              <h2 class="h3">Outside work</h2>
+              <div class="body"><p style="margin: 0">Aerobatic flying, photography, long-distance running, and designing small web tools like this site.</p></div>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
 
-        <hr class="divider" />
-      </div>
+  </main>
 
-      <!-- Footer -->
-      <div class="footer">
-        <p class="footer-text">Made with Tailwind, React, and Github</p>
-        <a href="#" class="footer-name">Linus Fischer</a>
+  <footer class="footer">
+    <div class="wrap">
+      <span class="meta">Linus Fischer</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/linus-fischer/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.rocket.eng.uci.edu/liquids/" target="_blank" rel="noopener noreferrer">UCI Rocket Project</a>
       </div>
     </div>
-  </div>
-</body>
+  </footer>
 
+  <script src="site.js" defer></script>
+</body>
 </html>

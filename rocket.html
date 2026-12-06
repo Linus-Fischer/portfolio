@@ -1,152 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UCI Rocket Project</title>
-  <link rel="stylesheet" href="global.styles.css" />
-  <link rel="stylesheet" href="rocket.styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Methalox rocket · Linus Fischer</title>
+  <meta name="description" content="Launch vehicle lead on the UCI Rocket Project, a student methalox rocket that reached 9,300 ft." />
+  <meta name="theme-color" content="#0b0c10" />
+  <meta property="og:title" content="Methalox rocket · Linus Fischer" />
+  <meta property="og:description" content="Launch vehicle lead on the UCI Rocket Project, a student methalox rocket that reached 9,300 ft." />
+  <meta property="og:image" content="https://linusfischer.com/images/poster-hotfire.jpg" />
   <link rel="icon" type="image/png" href="images/icon.png" />
+  <link rel="stylesheet" href="site.css" />
 </head>
-
 <body>
-  <div class="main-content">
-    <a href="index.html" class="home-icon">
-      <img src="images/plane.png" alt="Home" />
-    </a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/plane.png" alt="" width="32" height="32" />Linus Fischer</a>
+      <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Work</a></li>
+          <li><a href="rocket.html" aria-current="page">Rocket</a></li>
+          <li><a href="plane.html">Airplane</a></li>
+          <li><a href="aboutme.html">About</a></li>
+          <li><a href="experience.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <header class="gif-header">
-      <video class="gif-background" autoplay muted loop playsinline>
-        <source src="images/Final VTF YouTube Video - Trim.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-      <div class="gif-overlay">
-        <div class="gif-text-block">
-          <h1 class="gif-title">METHALOX</h1>
-          <p class="gif-subtitle">
-            Undergraduates building bi-propellant liquid rockets with our sights
-            set on breaking the collegiate methalox altitude world record
-          </p>
-        </div>
+  <main>
+    <div class="wrap">
+      <section class="page-head">
+        <p class="meta enter">UCI Rocket Project · Launch vehicle lead · Dec 2022 – Jan 2026</p>
+        <h1 class="title enter">A student-built methalox rocket</h1>
+        <p class="lead enter">Undergraduates building bipropellant liquid rockets, with our sights set on the collegiate methalox altitude record. I led the launch vehicle: the nose cone, fins, recovery system and the aerostructure that holds it together.</p>
+        <dl class="readout">
+          <div><dt class="meta">Apogee</dt><dd>9,300 ft</dd></div>
+          <div><dt class="meta">Propellants</dt><dd>Methane, oxygen</dd></div>
+          <div><dt class="meta">Recovery load</dt><dd>5,000 lbf</dd></div>
+          <div><dt class="meta">My role</dt><dd>Launch vehicle lead</dd></div>
+        </dl>
+      </section>
+
+      <div class="frame ratio-wide enter">
+        <video data-ambient autoplay muted loop playsinline preload="metadata" poster="images/poster-hotfire.jpg" aria-label="Engine hot fire on the test stand">
+          <source src="images/Final VTF YouTube Video - Trim.mp4" type="video/mp4" />
+        </video>
       </div>
-    </header>
+      <div class="caption">
+        <span class="meta">Engine hot fire on the vertical test stand</span>
+      </div>
 
-    <div class="flex">
-      <div class="small-col">
-
-        <div class="section-text">
-          <hr class="divider" />
-          <p class="section-text">
-            Watch the launch of our latest methalox rocket — an effort combining advanced CFD optimization,
-            stress-tested design, and a student-built airframe.
-          </p>
-          <hr class="divider" />
+      <section class="section" style="margin-top: 96px">
+        <div class="section-head">
+          <h2 class="h2">Launch</h2>
+          <p class="body">From integration on the rail to liftoff and the view from the nose cone at apogee.</p>
         </div>
-
-        <div class="project-content">
-          <h2 class="video-title">PTR Launch</h2>
-          <video class="project-video" autoplay muted loop controls>
+        <div class="frame ratio-wide">
+          <video controls playsinline preload="none" poster="images/poster-launch.jpg">
             <source src="images/Launch Reel LANDSCAPE.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
           </video>
         </div>
+      </section>
 
-        <div class="section-text">
-          <hr class="divider" />
-          <p class="section-text">
-            Watch the launch of our latest methalox rocket — an effort combining advanced CFD optimization,
-            stress-tested design, and a student-built airframe.
-          </p>
-          <hr class="divider" />
-        </div>
-
-        <!-- Recovery Gallery -->
-        <h2 class="video-title">Recovery and Manufacturing</h2>
-        <div class="project-section image-gallery">
-          <div class="media-item">
-            <h3 class="media-heading">Machining</h3>
-            <img src="images/Picture1.jpg" alt="Rocket Launch 1" class="rocket-image" />
-          </div>
-          <div class="media-item">
-            <h3 class="media-heading">Prototyping</h3>
-            <img src="images/Picture2.jpg" alt="Rocket Launch 2" class="rocket-image" />
-          </div>
-          <div class="media-item">
-            <h3 class="media-heading">Ejection Test</h3>
-            <video class="ejection-video" autoplay muted loop controls>
-              <source src="images/Ejection Test Recap Insta.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-          </div>
-          <div class="media-item">
-            <h3 class="media-heading">Launch Day</h3>
-            <img src="images/Picture7.jpg" alt="Rocket Launch 3" class="rocket-image" />
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">Ejection system</h2>
+          <div class="body">
+            <p>The ejection chamber separates the nose cone at apogee so the parachutes can deploy. I machined and assembled the chamber from aluminum tubing, shear pins and 3D-printed end caps that contain the black powder charge.</p>
+            <p>I prototyped and ground tested it until the seal held and the charge size gave the same clean separation every time. Each test refined the fit, the wiring layout and the safety procedures, until the design was ready to fly.</p>
           </div>
         </div>
-
-        <hr class="divider" />
-
-        <div class="project-section">
-          <p class="section-text">
-            The ejection chamber was designed to safely and reliably separate the nosecone at apogee. I machined and
-            assembled the chamber using aluminum tubing, shear pins, and 3D-printed end caps to contain the black powder
-            charge. I conducted multiple ground tests to validate the seal integrity and optimize the charge size for
-            consistent deployment. Each test helped refine the fit, wiring layout, and safety procedures to ensure
-            repeatable, flight-ready performance.
-          </p>
-          <hr class="divider" />
+        <div class="gallery cols-4" style="margin-top: 48px">
+          <figure>
+            <div class="frame ratio-tall"><img src="images/rocket-machining.jpg" alt="Linus operating a machine to cut the ejection chambers" loading="lazy" /></div>
+            <figcaption>Machining the ejection chambers</figcaption>
+          </figure>
+          <figure>
+            <div class="frame ratio-tall"><img src="images/rocket-ejection-prototype.jpg" alt="Aluminum ejection chamber beside a blue 3D-printed prototype" loading="lazy" /></div>
+            <figcaption>Flight chamber next to the printed prototype</figcaption>
+          </figure>
+          <figure>
+            <div class="frame ratio-tall"><video data-ambient autoplay muted loop playsinline preload="none" poster="images/poster-ejection.jpg" aria-label="Ejection test at night"><source src="images/Ejection Test Recap Insta.mp4" type="video/mp4" /></video></div>
+            <figcaption>Ejection test</figcaption>
+          </figure>
+          <figure>
+            <div class="frame ratio-tall"><img src="images/rocket-skin.jpg" alt="Linus holding the rocket's outer skin in the desert" loading="lazy" /></div>
+            <figcaption>Vehicle skin before launch</figcaption>
+          </figure>
         </div>
+      </section>
 
-        <!-- CFD Gallery -->
-        <h2 class="video-title">CFD and Analysis</h2>
-        <div class="project-section CFD-gallery">
-          <div class="media-item">
-            <h3 class="media-heading">these pics</h3>
-            <img src="images/Picture3.png" alt="Rocket Launch 1" class="CFD-image" />
-          </div>
-          <div class="media-item">
-            <h3 class="media-heading">need to be fixed</h3>
-            <img src="images/Picture4.png" alt="Rocket Launch 2" class="CFD-image" />
-          </div>
-          <div class="media-item">
-            <h3 class="media-heading">c</h3>
-            <img src="images/camera.png" alt="Rocket Launch 2" class="CFD-image" />
-          </div>
-          <div class="media-item">
-            <h3 class="media-heading">d Day</h3>
-            <img src="images/Picture6.png" alt="Rocket Launch 3" class="CFD-image" />
-          </div>
+      <section class="section">
+        <div class="section-head">
+          <h2 class="h2">Launch day</h2>
         </div>
-
-        <hr class="divider" />
-
-        <div class="project-section">
-          <p class="section-text">
-            yap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap
-            yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap yap yapyap
-            yap yapyap yap yap MORE TECHNICAL STUFF
-          </p>
+        <div class="gallery">
+          <figure class="span-2">
+            <div class="frame ratio-wide"><img src="images/rocket-launch-wide.jpg" alt="Rocket climbing out of a dust cloud above the desert" loading="lazy" /></div>
+            <figcaption>Clearing the tower</figcaption>
+          </figure>
+          <figure>
+            <div class="frame ratio-auto"><img src="images/rocket-launch.jpg" alt="Rocket lifting off the launch tower" loading="lazy" /></div>
+            <figcaption>Liftoff</figcaption>
+          </figure>
+          <figure class="span-all">
+            <div class="frame ratio-cinema"><img src="images/rocket-integration-wide.jpg" alt="Team integrating the rocket on the launch rail" loading="lazy" /></div>
+            <figcaption>Integration on the rail</figcaption>
+          </figure>
         </div>
+      </section>
 
-        <hr class="divider" />
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">What I did</h2>
+          <ul class="points">
+            <li>Designed and assembled the nose cone, fins and recovery system that carried the rocket to 9,300 ft</li>
+            <li>Led the ejection system through more than 10 prototypes using 3D printing, a CNC mill and a lathe</li>
+            <li>Wrote and ran black powder combustion and baffle filtration tests, doubling combustion efficiency while keeping contaminants off the parachutes</li>
+            <li>Designed and built lightweight carbon fiber fins</li>
+            <li>Drew the manufacturing drawings for the ejection chamber, launch lugs and engine mount in Siemens NX</li>
+            <li>Validated the bulkheads in Nastran for recovery shock loads up to 5,000 lbf, and ran 20 COMSOL CFD simulations to find the drag of each component and the full rocket</li>
+          </ul>
+        </div>
+      </section>
+    </div>
 
+  </main>
 
-        <!-- Footer Section -->
-      <div class="footer">
-        <p class="footer-text">Made with Tailwind, React, and Github</p>
-        <a href="#" class="footer-name">Linus Fischer</a>
+  <footer class="footer">
+    <div class="wrap">
+      <span class="meta">Linus Fischer</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/linus-fischer/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.rocket.eng.uci.edu/liquids/" target="_blank" rel="noopener noreferrer">UCI Rocket Project</a>
       </div>
+    </div>
+  </footer>
 
-        <!--<a href="https://www.rocket.eng.uci.edu/liquids/" target="_blank" rel="noopener noreferrer" class="icon-link">
-          <img src="images/UCIRP.gif" alt="Custom Icon" class="ucirp" />
-        </a>-->
-
-        
-      </div> <!-- End .small-col -->
-    </div> <!-- End .flex -->
-
-  </div> <!-- End .main-content -->
+  <script src="site.js" defer></script>
 </body>
-
 </html>
