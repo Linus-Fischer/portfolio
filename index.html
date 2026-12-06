@@ -1,149 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Linus Fischer</title>
-  <link rel="stylesheet" href="global.styles.css">
-  <link rel="stylesheet" href="index.styles.css">
-  <link rel="icon" type="image/png" href="images/icon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
-  <link href="https://db.onlinewebfonts.com/c/a9db66cbaf8b1781ee08aeaae793c61b?family=NewRailAlphabet-White" rel="stylesheet">
+  <meta name="description" content="Manufacturing engineer at Anduril, flight instructor and aspiring astronaut. Rocket, airplane build and work." />
+  <meta name="theme-color" content="#0b0c10" />
+  <meta property="og:title" content="Linus Fischer" />
+  <meta property="og:description" content="Manufacturing engineer at Anduril, flight instructor and aspiring astronaut. Rocket, airplane build and work." />
+  <meta property="og:image" content="https://linusfischer.com/images/poster-hotfire.jpg" />
+  <link rel="icon" type="image/png" href="images/icon.png" />
+  <link rel="stylesheet" href="site.css" />
 </head>
-
-
-<script>
-  window.addEventListener("DOMContentLoaded", () => {
-    const fadeTarget = document.getElementById("fadeTarget");
-    if (fadeTarget) {
-      fadeTarget.classList.add("fade-in-up");
-    }
-  });
-</script>
-
 <body>
-  <div class="flex">
-    <div class="small-col">
-      <a href="index.html" class="home-icon">
-        <img src="images/plane1.png" alt="Home" />
-      </a>
-
-      <!-- Hero / Intro Section -->
-      <div class="hero">
-        <h1 class="hero-name">Linus Fischer</h1>
-        <p class="hero-description">
-          I'm an aspiring astronaut with a passion for space exploration and advanced aerospace systems. My hands-on
-          engineering experience and drive to push human boundaries fuel my goal to contribute to future space missions.
-          Learn more <a href="aboutme.html" class="about-link"><u>About Me.</u></a>
-          <br>
-          <br>
-          Spent summer 2025 at SpaceX on the Starlink Manufacturing Team.
-
-        </p>
-        <div class="icon-row">
-          <a href="https://www.linkedin.com/in/linus-fischer/" target="_blank" rel="noopener noreferrer"
-            class="icon-link">
-            <img src="images/linkedin.png" alt="LinkedIn" class="icon" />
-          </a>
-          <a href="https://www.rocket.eng.uci.edu/liquids/" target="_blank" rel="noopener noreferrer" class="icon-link">
-            <img src="images/ucilogo.png" alt="UCI Rocket Project" class="icon" />
-          </a>
-        </div>
-        <hr class="divider" />
-      </div>
-
-      <!-- Everything below this will fade in -->
-       <div id="fadeTarget">
-
-
-      <!-- Resume Section -->
-      <div class="resume">
-        <a href="rocket.html" class="project-image-link">
-          <div class="resume-entry">
-            <div class="resume-date">
-              November 2023 – Present
-              <div class="resume-date-wrapper">
-              <!-- <img src="images/ucilogo.png" alt="Rocket Icon" class="resume-logo" /> -->
-              </div>
-            </div>
-            
-            <div class="resume-content">
-              <div class="resume-title">UCI Liquids Rocket Project</div>
-              <p class="resume-description">Leading structures for a student-built methalox rocket.</p>
-            </div>
-            <img src="images/vtfcloseup_specialedit.png" alt="UCI Liquids Rocket Project" class="project-image" />
-          </div>
-        </a>
-
-        <a href="experience.html#work" class="project-image-link">
-          <div class="resume-entry">
-            <div class="resume-date">
-              June 2025 – September 2025
-              <!-- <img src="images/spacexlogo.png" alt="Rocket Icon" class="resume-logo" /> -->
-            </div>
-            <div class="resume-content">
-              <div class="resume-title">SpaceX Manufacturing</div>
-              <p class="resume-description">Structures integration on Starlink</p>
-            </div>
-            <img src="images/spacexstarshio.webp" alt="SpaceX Manufacturing" class="project-image" />
-          </div>
-        </a>
-
-        <a href="plane.html" class="project-image-link">
-          <div class="resume-entry">
-            <div class="resume-date">
-              January 2021 – October 2023
-              <!-- <img src="images/vanslogo.png" alt="Rocket Icon" class="resume-logo" /> -->
-            </div>
-            <div class="resume-content">
-              <div class="resume-title">Aircraft Kit Build</div>
-              <p class="resume-description">Built RV-12iS aircraft in home garage</p>
-            </div>
-            <img src="images/SFpic.jpg" alt="Aircraft Build" class="project-image" />
-          </div>
-        </a>
-
-        <a href="experience.html#work" class="project-image-link">
-          <div class="resume-entry">
-            <div class="resume-date">
-              November 2022 – Present
-              <!-- <img src="images/ctilogo.png" alt="Rocket Icon" class="resume-logo" /> -->
-            </div>
-            <div class="resume-content">
-              <div class="resume-title">Carbon Technology, Inc</div>
-              <p class="resume-description">Synthesizing single walled carbon nanotubes</p>
-            </div>
-            <img src="images/ctipic.jpg" alt="CNT Research" class="project-image" />
-          </div>
-        </a>
-
-        <a href="experience.html#work" class="project-image-link">
-          <div class="resume-entry">
-            <div class="resume-date">
-              June 2024 – September 2024
-              <!-- <img src="images/porschelogo.png" alt="Rocket Icon" class="resume-logo" /> -->
-            </div>
-            <div class="resume-content">
-              <div class="resume-title">Porsche</div>
-              <p class="resume-description">Increasing manufacturing efficiency</p>
-            </div>
-            <img src="images/porsche.jpg" alt="Porsche" class="project-image" />
-          </div>
-        </a>
-      </div>
-      </div>
-      <hr class="divider" />
-
-      <!-- Footer Section -->
-      <div class="footer">
-        <p class="footer-text">Made with HTML, CSS, and GitHub Pages</p>
-        <a href="index.html" class="footer-name">Linus Fischer</a>
-      </div>
-    
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/plane.png" alt="" width="32" height="32" />Linus Fischer</a>
+      <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" aria-current="page">Work</a></li>
+          <li><a href="rocket.html">Rocket</a></li>
+          <li><a href="plane.html">Airplane</a></li>
+          <li><a href="aboutme.html">About</a></li>
+          <li><a href="experience.html">Resume</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="meta enter">Manufacturing engineer · Pilot · Builder</p>
+          <h1 class="display enter">I build things that fly</h1>
+          <p class="lead enter">I'm Linus Fischer, a manufacturing engineer at Anduril and a flight instructor who wants to be an astronaut. I led the launch vehicle for a student methalox rocket that reached 9,300 ft, and I built a two-seat airplane in my family's garage.</p>
+          <div class="actions enter">
+            <a class="btn btn-primary" href="rocket.html">See the rocket</a>
+            <a class="btn btn-secondary" href="experience.html">Resume</a>
+          </div>
+        </div>
+        <div class="hero-media enter">
+          <div class="frame ratio-photo">
+            <video data-ambient autoplay muted loop playsinline preload="metadata" poster="images/poster-hotfire.jpg" aria-label="Methalox engine hot fire on the test stand">
+              <source src="images/Final VTF YouTube Video - Trim.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="caption">
+            <span class="meta">Hot fire · liquid methane and oxygen</span>
+            <span class="meta">UCI Rocket Project</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-head">
+          <h2 class="h2">Work and projects</h2>
+        </div>
+        <ul class="log">
+        <li>
+          <a class="log-row" href="experience.html#anduril">
+            <span class="log-when meta">Jun 2026 – now</span>
+            <div class="log-main">
+              <h3 class="h3">Anduril Industries</h3>
+              <span class="log-role">Manufacturing engineer</span>
+              <p>Leading production of a quadcopter drone line, from the factory layout to a 10x production ramp in 2026.</p>
+            </div>
+            <div class="log-thumb"><img src="images/work-anduril.jpg" alt="Quadcopter drone in flight over hills" loading="lazy" /></div>
+          </a>
+        </li>
+        <li>
+          <a class="log-row" href="experience.html#spacex">
+            <span class="log-when meta">Jun – Sep 2025</span>
+            <div class="log-main">
+              <h3 class="h3">SpaceX</h3>
+              <span class="log-role">Manufacturing intern, Starlink aviation</span>
+              <p>Owned the Wi-Fi router and aviation tray assemblies and helped take kit output from 80 to over 100 a month.</p>
+            </div>
+            <div class="log-thumb"><img src="images/work-starlink.jpg" alt="Business jet with a Starlink aviation terminal on the fuselage" loading="lazy" /></div>
+          </a>
+        </li>
+        <li>
+          <a class="log-row" href="rocket.html">
+            <span class="log-when meta">Dec 2022 – Jan 2026</span>
+            <div class="log-main">
+              <h3 class="h3">UCI Rocket Project</h3>
+              <span class="log-role">Launch vehicle lead</span>
+              <p>Designed the nose cone, fins and recovery system for a liquid methalox rocket that reached an apogee of 9,300 ft.</p>
+              <span class="log-more">The rocket <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+            </div>
+            <div class="log-thumb"><img src="images/rocket-launch-wide.jpg" alt="Methalox rocket lifting off in the desert" loading="lazy" /></div>
+          </a>
+        </li>
+        <li>
+          <a class="log-row" href="experience.html#porsche">
+            <span class="log-when meta">Jun – Sep 2024</span>
+            <div class="log-main">
+              <h3 class="h3">Porsche</h3>
+              <span class="log-role">Manufacturing intern, Munich</span>
+              <p>Mapped the supply and operations planning workflow and found IT changes that improved on-time delivery by 15%.</p>
+            </div>
+            <div class="log-thumb"><img src="images/work-porsche.jpg" alt="Porsche assembly line" loading="lazy" /></div>
+          </a>
+        </li>
+        <li>
+          <a class="log-row" href="experience.html#dlr">
+            <span class="log-when meta">Jun – Aug 2023</span>
+            <div class="log-main">
+              <h3 class="h3">German Aerospace Center (DLR)</h3>
+              <span class="log-role">Aerodynamics intern, Hannover</span>
+              <p>Ran 30 CFD simulations of a supersonic business jet and cut its drag by 5% through canard placement.</p>
+            </div>
+            <div class="log-thumb"><img src="images/work-dlr.jpg" alt="CFD pressure plot of a supersonic business jet" loading="lazy" /></div>
+          </a>
+        </li>
+        <li>
+          <a class="log-row" href="experience.html#cti">
+            <span class="log-when meta">Nov 2022 – Jan 2024</span>
+            <div class="log-main">
+              <h3 class="h3">Carbon Technology</h3>
+              <span class="log-role">Materials science researcher</span>
+              <p>Grew carbon nanotubes by chemical vapor deposition and found the most stable of six catalyst variants.</p>
+            </div>
+            <div class="log-thumb"><img src="images/work-cti.jpg" alt="Linus in a cleanroom suit next to a microscope" loading="lazy" /></div>
+          </a>
+        </li>
+        <li>
+          <a class="log-row" href="plane.html">
+            <span class="log-when meta">2021 – 2023</span>
+            <div class="log-main">
+              <h3 class="h3">RV-12iS airplane build</h3>
+              <span class="log-role">Builder and test pilot</span>
+              <p>Built a two-seat experimental airplane with my family over three years, then flew its maiden flight and initial flight tests.</p>
+              <span class="log-more">The airplane <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+            </div>
+            <div class="log-thumb"><img src="images/SFpic.jpg" alt="View of the Golden Gate Bridge from the cockpit" loading="lazy" /></div>
+          </a>
+        </li>
+        </ul>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span class="meta">Linus Fischer</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/linus-fischer/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.rocket.eng.uci.edu/liquids/" target="_blank" rel="noopener noreferrer">UCI Rocket Project</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
 </body>
-
-
 </html>
