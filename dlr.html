@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Supersonic jet aerodynamics · Linus Fischer</title>
+  <meta name="description" content="Aerodynamics internship at the German Aerospace Center: CFD of a supersonic business jet that cut its drag by 5%." />
+  <meta name="theme-color" content="#0b0c10" />
+  <meta property="og:title" content="Supersonic jet aerodynamics · Linus Fischer" />
+  <meta property="og:description" content="Aerodynamics internship at the German Aerospace Center: CFD of a supersonic business jet that cut its drag by 5%." />
+  <meta property="og:image" content="https://linusfischer.com/media/work/dlr-supersonic-jet-cfd.jpg" />
+  <link rel="icon" type="image/png" href="media/brand/favicon.png" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="media/brand/logo.png" alt="" width="32" height="32" />Linus Fischer</a>
+      <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#work" aria-current="page">Work</a></li>
+          <li><a href="rocket.html">Rocket</a></li>
+          <li><a href="plane.html">Airplane</a></li>
+          <li><a href="aboutme.html">About</a></li>
+          <li><a href="experience.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="page-head">
+        <p class="meta enter">German Aerospace Center (DLR) · Aerodynamics intern · Hannover · Jun – Aug 2023</p>
+        <h1 class="title enter">Finding cruise efficiency for a supersonic business jet</h1>
+        <p class="lead enter">At the German Aerospace Center I ran computational fluid dynamics on a supersonic business jet concept, looking for the cruise condition and canard setup that gave it the best efficiency.</p>
+        <dl class="readout">
+          <div><dt class="meta">Simulations</dt><dd>30</dd></div>
+          <div><dt class="meta">Drag reduction</dt><dd>5%</dd></div>
+          <div><dt class="meta">Variables</dt><dd>Mach, altitude, AoA</dd></div>
+          <div><dt class="meta">Analysis</dt><dd>Python</dd></div>
+        </dl>
+      </section>
+
+      <div class="frame ratio-wide enter"><img src="media/work/dlr-supersonic-jet-cfd.jpg" alt="CFD pressure plot of a supersonic business jet" /></div>
+      <div class="caption">
+        <span class="meta">Pressure distribution on the supersonic business jet</span>
+      </div>
+
+      <section class="section" style="margin-top: 96px">
+        <div class="split-text">
+          <h2 class="h2">The question</h2>
+          <div class="body">
+            <p>A supersonic business jet has to be efficient across a wide range of speeds and altitudes. The design question was which cruise condition it should be optimized for, and how the canard, the small forward wing, should be positioned and angled to keep the aircraft stable without adding drag.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">What I did</h2>
+          <ul class="points">
+            <li>Set up and ran 30 CFD simulations across Mach numbers, altitudes and angles of attack to map the jet's aerodynamic performance</li>
+            <li>Varied canard position and incidence angle to see how each configuration affected stability and drag</li>
+            <li>Wrote Python tooling to turn the results into performance and heat maps of lift-to-drag ratio and pressure distribution, so trends across operating conditions were easy to compare</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">Result</h2>
+          <div class="body">
+            <p>The maps pointed to canard configurations that improved stability while reducing drag, and the recommended setup cut the aircraft's drag by 5%.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="actions">
+          <a class="btn btn-secondary" href="index.html#work">All work</a>
+          <a class="btn btn-secondary" href="experience.html">Resume</a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span class="meta">Linus Fischer</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/linus-fischer/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.rocket.eng.uci.edu/liquids/" target="_blank" rel="noopener noreferrer">UCI Rocket Project</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
