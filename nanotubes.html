@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Carbon nanotube research · Linus Fischer</title>
-  <meta name="description" content="Materials science research at Carbon Technology: optimizing carbon nanotube growth by chemical vapor deposition." />
+  <meta name="description" content="Materials science research at Carbon Technology: how catalyst particle size and reduction time affect carbon nanotube growth." />
   <meta name="theme-color" content="#0b0c10" />
   <meta property="og:title" content="Carbon nanotube research · Linus Fischer" />
-  <meta property="og:description" content="Materials science research at Carbon Technology: optimizing carbon nanotube growth by chemical vapor deposition." />
+  <meta property="og:description" content="Materials science research at Carbon Technology: how catalyst particle size and reduction time affect carbon nanotube growth." />
   <meta property="og:image" content="https://linusfischer.com/media/work/carbon-technology-cleanroom.jpg" />
   <link rel="icon" type="image/png" href="media/brand/favicon.png" />
   <link rel="stylesheet" href="site.css" />
@@ -34,46 +34,86 @@
       <section class="page-head">
         <p class="meta enter">Carbon Technology · Materials science researcher · Irvine · Nov 2022 – Jan 2024</p>
         <h1 class="title enter">Growing carbon nanotubes in the cleanroom</h1>
-        <p class="lead enter">For over a year alongside my studies I worked in a cleanroom on chemical vapor deposition, the process that grows carbon nanotubes from tiny catalyst particles. My focus was making those particles stable so the nanotubes grow with a consistent diameter.</p>
+        <p class="lead enter">Alongside my studies I worked in a cleanroom at Carbon Technology on the catalyst particles that carbon nanotubes grow from. My project was to find out how those particles change while they are prepared, and which particle size stays stable enough to grow nanotubes of a consistent diameter.</p>
         <dl class="readout">
-          <div><dt class="meta">Catalyst variants</dt><dd>6</dd></div>
+          <div><dt class="meta">Catalyst sizes</dt><dd>6</dd></div>
+          <div><dt class="meta">Reduction times</dt><dd>0 to 30 min</dd></div>
           <div><dt class="meta">Projected growth</dt><dd>+30%</dd></div>
-          <div><dt class="meta">Process</dt><dd>CVD</dd></div>
-          <div><dt class="meta">Imaging</dt><dd>AFM, SEM</dd></div>
+          <div><dt class="meta">Imaging</dt><dd>AFM, SEM, Raman</dd></div>
         </dl>
       </section>
 
-      <div class="frame ratio-tall enter" style="max-width: 420px"><img src="media/work/carbon-technology-cleanroom.jpg" alt="Linus in a cleanroom suit next to a microscope" /></div>
-      <div class="caption">
-        <span class="meta">In the cleanroom</span>
+      <div class="gallery cols-2">
+        <figure>
+          <div class="frame ratio-tall"><img src="media/work/carbon-technology-cleanroom.jpg" alt="Linus in a cleanroom suit next to a microscope" /></div>
+          <figcaption>In the cleanroom</figcaption>
+        </figure>
+        <figure>
+          <div class="frame ratio-tall"><img src="media/work/cti-afm-microscope.jpg" alt="Atomic force microscope on a granite vibration isolation table" /></div>
+          <figcaption>The atomic force microscope I used to measure the particles</figcaption>
+        </figure>
       </div>
 
       <section class="section" style="margin-top: 96px">
         <div class="split-text">
           <h2 class="h2">The problem</h2>
           <div class="body">
-            <p>In chemical vapor deposition, nanotubes grow from catalyst particles on a substrate. If those particles drift in size or clump together during the process, the nanotubes come out uneven. The goal was to find growth conditions and a catalyst that stay stable over time.</p>
+            <p>Carbon nanotubes can carry about 550,000 times more current per area than copper, but they are hard to produce in uniform batches with a controlled diameter. A nanotube's diameter follows the catalyst particle it grows from, so the particles have to stay the same size through the whole process.</p>
+            <p>Iron has been the usual catalyst, and it isn't stable at growth temperatures. The catalyst we studied was a bimetal alloy of a high melting point metal and an iron group metal, meant to hold its size better.</p>
           </div>
         </div>
       </section>
 
       <section class="section">
         <div class="split-text">
-          <h2 class="h2">What I did</h2>
+          <h2 class="h2">The experiment</h2>
+          <div class="body">
+            <p>The project compared six sizes of alloy nanoparticles, spin-coated onto silicon wafers. Before growing nanotubes, the particles go through a reduction step. I prepared samples of each size reduced for 0, 10, 20 and 30 minutes to see how the particles changed over that time. The figures and results below are from four of the sizes: XS, S, M and XL.</p>
+            <p>I imaged every sample with an atomic force microscope, which measures particle height by bouncing a laser off a tiny cantilever as it scans the surface. From each image I counted the particle density and fit a Gaussian to the size distribution to get its peak diameter and spread.</p>
+          </div>
+        </div>
+        <figure style="margin: 48px 0 0">
+          <div class="frame" style="aspect-ratio: 1600 / 421; background: #fff"><img src="media/work/cti-afm-m1-reduction.jpg" alt="Four atomic force microscope scans of size M catalyst particles after 0, 10, 20 and 30 minutes of reduction" loading="lazy" style="object-fit: contain" /></div>
+        </figure>
+        <div class="caption">
+          <span class="meta">AFM scans of the size M particles after 0, 10, 20 and 30 minutes of reduction.</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">Growing the nanotubes</h2>
+          <div class="body">
+            <p>For the M catalyst we then grew nanotubes by chemical vapor deposition on wafers from each reduction time. I counted nanotube density in scanning electron microscope images and used Raman spectroscopy to measure diameters, since a nanotube's diameter in nanometers is 248 divided by its Raman shift. The Raman spectra showed the M catalyst gave good diameter control and selectivity.</p>
+          </div>
+        </div>
+        <figure style="margin: 48px 0 0">
+          <div class="frame" style="aspect-ratio: 1600 / 388; background: #fff"><img src="media/work/cti-sem-m1-nanotubes.jpg" alt="Four scanning electron microscope images of carbon nanotubes grown on the size M catalyst" loading="lazy" style="object-fit: contain" /></div>
+        </figure>
+        <div class="caption">
+          <span class="meta">SEM images of nanotubes grown on the M catalyst, left to right from 0 to 30 minutes of reduction</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">What the data showed</h2>
           <ul class="points">
-            <li>Ran chemical vapor deposition experiments to optimize growth conditions, focusing on catalyst particle stability and diameter control</li>
-            <li>Measured particle density, nanotube diameter and uniformity with atomic force and scanning electron microscopy</li>
-            <li>Fit Gaussian distributions to the measurements to work out growth kinetics and the best reduction times</li>
-            <li>Compared six catalyst sizes over time to see which held its diameter and density</li>
+            <li>Every particle size reached its largest diameter at about 20 minutes of reduction</li>
+            <li>Particle density fell over time in all four sizes. M dropped 16% and XL dropped 12%, the smallest drops</li>
+            <li>M held its diameter most steadily from 0 to 30 minutes and had a low spread, so it was the most stable catalyst</li>
+            <li>XS and S had wide size distributions, which means less uniform nanotubes</li>
+            <li>Many samples had a wide spread, which made statistical significance hard to establish. The catalyst clearly changes during reduction, but the exact causes weren't understood yet</li>
           </ul>
         </div>
       </section>
 
       <section class="section">
         <div class="split-text">
-          <h2 class="h2">Result</h2>
+          <h2 class="h2">Result and next steps</h2>
           <div class="body">
-            <p>One catalyst size was the most stable of the six, with minimal variation in diameter and density over time. I proposed changes to the catalyst composition that were projected to increase nanotube growth by 30%, and presented the findings and next steps, including testing higher melting point metals, to the Electrical Engineering faculty board.</p>
+            <p>Across the six sizes I identified the most stable catalyst and proposed changes to its composition that were projected to increase nanotube growth by 30%. I presented the findings to the Electrical Engineering faculty board.</p>
+            <p>The next steps I proposed were to collect data at a longer reduction time, try a catalyst with an even higher melting point metal and test its thermal stability, and image the particles with a transmission electron microscope.</p>
           </div>
         </div>
       </section>
