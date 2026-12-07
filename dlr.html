@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Supersonic jet aerodynamics · Linus Fischer</title>
-  <meta name="description" content="Aerodynamics internship at the German Aerospace Center: CFD of a supersonic business jet that cut its drag by 5%." />
+  <meta name="description" content="Aerodynamics internship at the German Aerospace Center: CFD of an eight-passenger supersonic business jet: mesh study, Mach and angle of attack sweeps, cruise maps and canard trim." />
   <meta name="theme-color" content="#0b0c10" />
   <meta property="og:title" content="Supersonic jet aerodynamics · Linus Fischer" />
-  <meta property="og:description" content="Aerodynamics internship at the German Aerospace Center: CFD of a supersonic business jet that cut its drag by 5%." />
+  <meta property="og:description" content="Aerodynamics internship at the German Aerospace Center: CFD of an eight-passenger supersonic business jet: mesh study, Mach and angle of attack sweeps, cruise maps and canard trim." />
   <meta property="og:image" content="https://linusfischer.com/media/work/dlr-supersonic-jet-cfd.jpg" />
   <link rel="icon" type="image/png" href="media/brand/favicon.png" />
   <link rel="stylesheet" href="site.css" />
@@ -34,12 +34,12 @@
       <section class="page-head">
         <p class="meta enter">German Aerospace Center (DLR) · Aerodynamics intern · Hannover · Jun – Aug 2023</p>
         <h1 class="title enter">Finding cruise efficiency for a supersonic business jet</h1>
-        <p class="lead enter">At the German Aerospace Center I ran computational fluid dynamics on a supersonic business jet concept, looking for the cruise condition and canard setup that gave it the best efficiency.</p>
+        <p class="lead enter">At DLR's Institute of Aerodynamics and Flow Technology I ran CFD on an eight-passenger supersonic business jet from the STORMIE research project. I was looking for the cruise speed, angle of attack, altitude and canard setting that give it the best lift-to-drag ratio.</p>
         <dl class="readout">
-          <div><dt class="meta">Simulations</dt><dd>30</dd></div>
-          <div><dt class="meta">Drag reduction</dt><dd>5%</dd></div>
-          <div><dt class="meta">Variables</dt><dd>Mach, altitude, AoA</dd></div>
-          <div><dt class="meta">Analysis</dt><dd>Python</dd></div>
+          <div><dt class="meta">Cruise case</dt><dd>Mach 1.4</dd></div>
+          <div><dt class="meta">Best L/D at Mach 1.4</dt><dd>7.6 at 6° AoA</dd></div>
+          <div><dt class="meta">Canard trim at cruise</dt><dd>2.2°</dd></div>
+          <div><dt class="meta">Tools</dt><dd>TAU, CPACS, Python</dd></div>
         </dl>
       </section>
 
@@ -50,30 +50,75 @@
 
       <section class="section" style="margin-top: 96px">
         <div class="split-text">
-          <h2 class="h2">The question</h2>
+          <h2 class="h2">The project</h2>
           <div class="body">
-            <p>A supersonic business jet has to be efficient across a wide range of speeds and altitudes. The design question was which cruise condition it should be optimized for, and how the canard, the small forward wing, should be positioned and angled to keep the aircraft stable without adding drag.</p>
+            <p>STORMIE (Supersonic Open Research Models and Impact on Environment) is a DLR project on supersonic aircraft that keep noise and fuel burn down. Its business jet concept carries eight passengers and has canards near the nose. My internship sat in the conceptual design phase: take the CPACS model of the jet, run it through DLR's TAU flow solver with the CPACS4TAU toolchain, and turn the results into aeroperformance maps the designers could use.</p>
+            <p>I wrote it up as a 39-page internship report. The chapter on how DLR builds and combines the maps is internal and was removed from the public version, so this page covers what I found.</p>
           </div>
         </div>
       </section>
 
       <section class="section">
         <div class="split-text">
-          <h2 class="h2">What I did</h2>
+          <h2 class="h2">Checking the mesh first</h2>
+          <div class="body">
+            <p>CPACS4TAU sets mesh density with a grid quality from 1 to 10. Before trusting any trend I ran the supersonic cruise case (Mach 1.4 at 14,466 m, target lift coefficient 0.191) at grid qualities 2, 3, 4 and 6.</p>
+            <p>Lift-to-drag rose from 7.40 to 8.08 as the mesh got finer, and extrapolating against element count put a perfectly fine mesh at about 8.3. So the coarsest mesh read L/D about 11% low. It found the trim angle of attack within 1.4% (4.98° against 4.91°), though, and ran in 6 hours instead of 48.7. I used coarse meshes for angle of attack and Mach sweeps, and fine meshes wherever lift, drag or surface pressure mattered. Subsonic cases at Mach 0.8 needed their own mesh and took about three times as long to converge.</p>
+          </div>
+        </div>
+        <div class="gallery cols-2" style="margin-top: 48px">
+          <figure>
+            <div class="frame ratio-wide"><img src="media/work/dlr-pressure-bottom.jpg" alt="Pressure coefficient on the underside of the jet at grid quality 6 and grid quality 2" loading="lazy" /></div>
+            <figcaption>Underside pressure at Mach 1.4: fine mesh above the centerline, coarse mesh below</figcaption>
+          </figure>
+          <figure>
+            <div class="frame ratio-wide"><img src="media/work/dlr-pressure-top.jpg" alt="Pressure coefficient on the top of the jet at grid quality 6 and grid quality 2" loading="lazy" /></div>
+            <figcaption>Top surface. The coarse mesh smears the pressure jump at the wing and canard edges.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">Angle of attack and Mach sweeps</h2>
           <ul class="points">
-            <li>Set up and ran 30 CFD simulations across Mach numbers, altitudes and angles of attack to map the jet's aerodynamic performance</li>
-            <li>Varied canard position and incidence angle to see how each configuration affected stability and drag</li>
-            <li>Wrote Python tooling to turn the results into performance and heat maps of lift-to-drag ratio and pressure distribution, so I could compare trends across operating conditions</li>
+            <li>At Mach 1.4 I swept angle of attack from −2° to 10°. Lift grew linearly with angle of attack, with no stall up to 10°. Drag was lowest at 2°, and lift against drag traced a clean drag polar, which matched what theory predicts and gave me confidence in the setup.</li>
+            <li>I then ran Mach 0.8 to 1.6 on the fine mesh, using DLR's CARA computing cluster to keep run times manageable. L/D peaked at 11.6 at Mach 0.9, then fell to 6.6 at Mach 1.4 and 5.5 at Mach 1.6 as wave drag grew. The angle of attack needed to hold altitude dropped from 6.0° to 2.6° over the same range.</li>
           </ul>
         </div>
       </section>
 
       <section class="section">
         <div class="split-text">
-          <h2 class="h2">Result</h2>
+          <h2 class="h2">Cruise maps for STORMIE</h2>
           <div class="body">
-            <p>The maps pointed to canard configurations that improved stability while reducing drag, and the recommended setup cut the aircraft's drag by 5%.</p>
+            <p>Another DLR institute asked for a full set of cases: altitudes of 10,000, 12,500 and 15,000 m, Mach 0.9 to 1.4, and angles of attack from 0° to 12°. I ran the grid, filled gaps with a second round at Mach 1.3 and 12°, and wrote Python scripts that interpolate the results into L/D heat maps for each altitude.</p>
+            <p>The best L/D overall was subsonic, near Mach 0.9 and 4°. At the Mach 1.4 cruise speed the best point was about 6° angle of attack, with L/D of 7.6 at 10,000 m and 7.4 at 15,000 m. I repeated the supersonic cases with 2° of sideslip. L/D dropped slightly, because some of the lift now points sideways, but 6° stayed the best angle.</p>
           </div>
+        </div>
+        <div class="gallery cols-2" style="margin-top: 48px">
+          <figure>
+            <div class="frame ratio-wide"><img src="media/work/dlr-ld-map-10000m.jpg" alt="Heat map of lift-to-drag ratio against Mach number and angle of attack at 10,000 m" loading="lazy" /></div>
+            <figcaption>L/D at 10,000 m. The red point marks the best L/D at Mach 1.4.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame ratio-wide"><img src="media/work/dlr-ld-map-15000m.jpg" alt="Heat map of lift-to-drag ratio against Mach number and angle of attack at 15,000 m" loading="lazy" /></div>
+            <figcaption>The same map at 15,000 m</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="split-text">
+          <h2 class="h2">Setting the canard</h2>
+          <div class="body">
+            <p>The baseline model has its canards at 0° incidence. I rotated them to −12°, −7.5°, 7.5° and 15° in the CPACS model and ran each setting from Mach 0.3 to 1.4 at 10,000 m and 3° angle of attack.</p>
+            <p>Leaving the canards at 0° gave the best L/D at every Mach number. To fly level and trimmed, with zero pitching moment, the jet needs about 2.2° of canard incidence at Mach 1.4. That costs a little L/D, and I recommended checking whether the flaps could trim it more cheaply. The trim setting rises with speed up to Mach 1.05 and then falls.</p>
+          </div>
+        </div>
+        <div class="frame ratio-wide" style="margin-top: 48px"><img src="media/work/dlr-canard-map.jpg" alt="Line chart of lift-to-drag ratio against Mach number for five canard incidence angles and the trimmed condition" loading="lazy" /></div>
+        <div class="caption">
+          <span class="meta">L/D against Mach for each canard setting. The dashed black line is trimmed flight.</span>
         </div>
       </section>
 
