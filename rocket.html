@@ -89,8 +89,8 @@
               <li><strong>SR-2, May 2024.</strong> About 2,000 ft. The main stayed in the bag the whole way down. The shock cord was taped too tightly in too narrow a tube, and the rocket landed at 50 ft/s.</li>
               <li><strong>SR-3, Feb 2025.</strong> Scaled up to MOCH4's 8 in diameter with my aluminum chamber and 12 g of powder. The nose cone ejected cleanly, but the main came out at apogee and the charge burned a hole in it.</li>
               <li><strong>SR-4, spring 2025.</strong> A weak ejection, because the nylon shear pins didn't shear cleanly. An experienced flyer reviewed the flight and told us our chambers were too big and used too much powder.</li>
-              <li><strong>SR-5, Dec 2025.</strong> Flew the exact MOCH4 recovery hardware on a phenolic airframe and a custom L motor. It came back, but the main deployed late, so we reworked the deployment logic and harness.</li>
-              <li><strong>SR-6 and SR-7, Feb 2026.</strong> Flew alongside VTF 5 and recovered under parachute. The recovery skin survived the shock.</li>
+              <li><strong>SR-5, Dec 2025.</strong> Flew the exact MOCH4 recovery hardware on a phenolic airframe and a custom L motor. It came back, but the main deployed late, so we reworked the deployment logic and harness. My failure analysis also found the root cause of fiberglass peeling off the recovery skin, and we extended the skin and laid it up again to fit the new motor mount.</li>
+              <li><strong>SR-6 and SR-7, Feb 2026.</strong> Flew alongside VTF 5 and recovered under parachute, with a metal wire added to the harness to hold the tender descenders. The recovery skin survived the shock.</li>
             </ul>
           </div>
         </div>
@@ -100,9 +100,10 @@
         <div class="split-text">
           <h2 class="h2">Ejection system</h2>
           <div class="body">
-            <p><strong>3D printed.</strong> The first chambers were printed in PETG. They held only about 3 grams of black powder, and on SR-1 the chamber sheared above the charge.</p>
-            <p><strong>Machined aluminum.</strong> In fall 2024 I wrote the manufacturing plan and machined new chambers from 6061 aluminum on the lathe and mill, including the 16-pitch threads that join the two halves. Each chamber had to stay under a pound and carry two e-matches, with copper mesh baffles to catch the hot soot. Ground tests at FAR showed the MOCH4 nose cone would eject, and the design flew on SR-3.</p>
-            <p><strong>Simplified.</strong> After SR-3 and SR-4 we started deleting parts. In fall 2025 the filtration and extra chamber sections went, a fire blanket protected the parachutes instead, and putty and tape sealed the charge well. We ran eight ejection tests in one quarter to tune it. The final design fires 9 grams at apogee and a 12 gram reserve two seconds later.</p>
+            <p><strong>3D printed.</strong> I started in fall 2023 by comparing black powder with CO2 canister ejection, and the team went with black powder. The first chambers were printed in PETG and held only about 3 grams of it. On SR-1 the chamber sheared above the charge, and the radial screws in the plywood recovery bulkhead I designed with a teammate split it. In ground tests that winter the threads let go and both halves of a chamber blew apart.</p>
+            <p><strong>Machined aluminum.</strong> In fall 2024 I wrote the manufacturing plan and machined new chambers from 6061 aluminum on the lathe and mill, including the 16-pitch threads that join the two halves. Each chamber had to stay under a pound and carry two e-matches, with copper mesh baffles to catch the hot soot. The first aluminum versions necked because the walls were too thin. In a test of two filter lids, a cross pattern caught all of the soot.</p>
+            <p>On the December 2024 test fire trip I ran three live ejection tests at FAR. They blew the MOCH4 nose cone off, and they showed I had oversized the chambers. The next version was smaller and shorter, but the parachutes still came back scorched. So the third version got a new hole pattern, which I cut on the CNC mill, and an interim disk to trap soot, packed with 62 layers of mesh. I machined three, one of them a spare. An aluminum chamber flew on SR-3.</p>
+            <p><strong>Simplified.</strong> After SR-3 and SR-4 we started deleting parts. In fall 2025 the filtration and extra chamber sections went, a fire blanket protected the parachutes instead, and putty and tape sealed the charge well. We ran eight ejection tests in one quarter to tune it. One finding: tape over the charge cap weakened the blast, and tape around its sides made it stronger. The final design fires 9 grams at apogee and a 12 gram reserve two seconds later.</p>
           </div>
         </div>
         <div class="gallery cols-4" style="margin-top: 48px">
@@ -141,8 +142,9 @@
         <div class="split-text">
           <h2 class="h2">Aerostructure</h2>
           <div class="body">
-            <p><strong>Fins.</strong> I compared fin planforms in CFD and settled on a swept fin with a NACA 0012 profile, enlarged 20% for stability. We laid them up in carbon fiber, using prepreg donated by SpaceX. The first cure failed because the vacuum bag wasn't rated for the oven temperature, and the next one worked.</p>
+            <p><strong>Fins.</strong> I compared fin planforms in CFD and settled on a swept fin with a NACA 0012 profile, enlarged 20% for stability. I also simulated the drag of the fins and launch lugs to decide where they sit on the rocket. We laid them up in carbon fiber, using prepreg donated by SpaceX. The first cure failed because the vacuum bag wasn't rated for the oven temperature, and the next one worked.</p>
             <p><strong>Recovery and avionics skin.</strong> PTR came apart where the airframe met the recovery loads, so we redesigned this section as a 3D printed carbon fiber ABS shell in three pieces, reinforced with a composite layup. It has channels for the stringers and shortens the recovery bay to about 9 inches. The first unreinforced print blew apart in an ejection test, which is how we learned the layup wasn't optional.</p>
+            <p><strong>Launch lugs.</strong> PTR pitched over as it left the rail, from crosswind, rail misalignment and low thrust to weight. For MOCH4 we sized the nylon lugs for 100 lbf of side load and used a 10 ft aluminum T-bar to line up the forward and aft lugs.</p>
             <p><strong>Drawings.</strong> I drew the ejection chamber, launch lugs and engine mount in Siemens NX for manufacturing.</p>
           </div>
         </div>
@@ -177,7 +179,7 @@
         <div class="split-text">
           <h2 class="h2">Leading the subteam</h2>
           <div class="body">
-            <p>I became launch vehicle co-lead in spring 2025 and lead that fall. I ran recruiting, set up the schedule, and wrote the safety procedures for ejection testing. I also taught new members how to cut threads on the lathe and how to lay up composites.</p>
+            <p>I became launch vehicle co-lead in spring 2025 and lead that fall. I ran recruiting, set up the schedule, and wrote the safety procedures for ejection testing. I also taught new members how to cut threads on the lathe and how to lay up composites, and helped write the step-by-step recovery assembly instructions for launch day. Before each test fire I was at nearly every cold flow, helping hoist and assemble the stand. In my last quarter I picked and trained the next leads and handed off my work.</p>
           </div>
         </div>
       </section>
