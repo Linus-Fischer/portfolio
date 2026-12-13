@@ -1,4 +1,9 @@
 (function () {
+  // Show the home page as plain linusfischer.com, even when someone opens /index.html.
+  if (/\/index\.html$/.test(location.pathname) && window.history && history.replaceState) {
+    history.replaceState(null, "", location.pathname.replace(/index\.html$/, "") + location.search + location.hash);
+  }
+
   var nav = document.querySelector(".nav");
   var toggle = document.querySelector(".nav-toggle");
 
