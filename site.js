@@ -1,7 +1,8 @@
 (function () {
-  // Show the home page as plain linusfischer.com, even when someone opens /index.html.
-  if (/\/index\.html$/.test(location.pathname) && window.history && history.replaceState) {
-    history.replaceState(null, "", location.pathname.replace(/index\.html$/, "") + location.search + location.hash);
+  // Show clean addresses: linusfischer.com instead of /index.html, and /rocket instead of /rocket.html.
+  if (/\.html$/.test(location.pathname) && location.protocol !== "file:" && window.history && history.replaceState) {
+    var clean = location.pathname.replace(/index\.html$/, "").replace(/\.html$/, "");
+    history.replaceState(null, "", clean + location.search + location.hash);
   }
 
   var nav = document.querySelector(".nav");
