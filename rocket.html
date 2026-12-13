@@ -18,11 +18,11 @@
 <body>
   <header class="nav">
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="media/brand/logo.png" alt="" width="32" height="32" />Linus Fischer</a>
+      <a class="brand" href="/"><img src="media/brand/logo.png" alt="" width="32" height="32" />Linus Fischer</a>
       <nav aria-label="Main">
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html">Work</a></li>
+          <li><a href="/">Work</a></li>
           <li><a href="rocket.html" aria-current="page">Rocket</a></li>
           <li><a href="plane.html">Airplane</a></li>
           <li><a href="aboutme.html">About</a></li>
@@ -56,6 +56,41 @@
       </div>
 
       <section class="section" style="margin-top: 96px">
+        <div class="section-head">
+          <h2 class="h2">PTR launch day</h2>
+        </div>
+        <div class="frame ratio-wide" style="margin-bottom: 24px">
+          <video controls playsinline preload="none" poster="media/rocket/launch-reel-poster.jpg">
+            <source src="media/rocket/launch-reel.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="gallery">
+          <figure class="span-2">
+            <div class="frame ratio-wide"><img width="1042" height="586" src="media/rocket/launch-clearing-tower.jpg" alt="PTR climbing out of a dust cloud above the desert" loading="lazy" /></div>
+            <figcaption>PTR clearing the tower, April 29, 2023</figcaption>
+          </figure>
+          <figure>
+            <div class="frame ratio-auto"><img width="500" height="850" src="media/rocket/liftoff.jpg" alt="PTR lifting off the launch tower" loading="lazy" /></div>
+            <figcaption>PTR liftoff at FAR</figcaption>
+          </figure>
+          <figure class="span-all">
+            <div class="frame ratio-cinema"><img width="1920" height="1080" src="media/rocket/integration-on-rail.jpg" alt="Team integrating PTR on the launch rail" loading="lazy" /></div>
+            <figcaption>Integrating PTR on the rail</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2 class="h2">MOCH4 VTF 5</h2>
+        </div>
+        <div class="frame ratio-wide"><video src="media/rocket/video/vtf5.mp4" poster="media/rocket/video/vtf5.jpg" controls muted playsinline preload="none" aria-label="Telephoto video of MOCH4 VTF 5 test fire"></video></div>
+        <div class="caption">
+          <span class="meta">VTF 5, February 2026</span>
+        </div>
+      </section>
+
+      <section class="section">
         <div class="split-text">
           <h2 class="h2">PTR: up fine, down in pieces</h2>
           <div class="body">
@@ -104,20 +139,16 @@
             <figcaption>Preparing the stand for VTF 3</figcaption>
           </figure>
           <figure>
-            <div class="frame ratio-tall"><img width="750" height="1000" src="media/rocket/vtf3-scorched-shield.jpg" alt="Burn marks on the mesh shield of the test stand" loading="lazy" /></div>
-            <figcaption>Burn marks on the stand after VTF 3</figcaption>
-          </figure>
-          <figure>
             <div class="frame ratio-tall"><img width="1133" height="1400" src="media/rocket/vtf4-stand-night.jpg" alt="MOCH4 on the vertical test stand at night, venting oxygen" loading="lazy" /></div>
             <figcaption>MOCH4 venting on the stand the night of VTF 4</figcaption>
           </figure>
-          <figure>
-            <div class="frame ratio-tall"><img width="990" height="660" src="media/rocket/vtf5-packing-up.jpg" alt="Team carrying the engine into a truck at sunset" loading="lazy" /></div>
+          <figure class="span-2">
+            <div class="frame ratio-wide"><img width="990" height="660" src="media/rocket/vtf5-packing-up.jpg" alt="Team carrying the engine into a truck at sunset" loading="lazy" /></div>
             <figcaption>Packing up the engine after VTF 5</figcaption>
           </figure>
         </div>
-        <div class="gallery" style="margin-top: 24px">
-          <figure class="span-2">
+        <div class="gallery cols-2" style="margin-top: 24px">
+          <figure>
             <div class="frame ratio-wide"><video src="media/rocket/video/vtf1.mp4" poster="media/rocket/video/vtf1.jpg" controls muted playsinline preload="none" aria-label="Video of MOCH4 VTF 1 test fire"></video></div>
             <figcaption>VTF 1, December 2024</figcaption>
           </figure>
@@ -132,10 +163,6 @@
           <figure>
             <div class="frame ratio-wide"><video src="media/rocket/video/vtf4.mp4" poster="media/rocket/video/vtf4.jpg" controls muted playsinline preload="none" aria-label="Video of MOCH4 VTF 4 test fire at night"></video></div>
             <figcaption>VTF 4, December 2025</figcaption>
-          </figure>
-          <figure>
-            <div class="frame ratio-wide"><video src="media/rocket/video/vtf5.mp4" poster="media/rocket/video/vtf5.jpg" controls muted playsinline preload="none" aria-label="Telephoto video of MOCH4 VTF 5 test fire"></video></div>
-            <figcaption>VTF 5, February 2026</figcaption>
           </figure>
         </div>
       </section>
@@ -254,31 +281,6 @@
             <p><strong>Launch lugs.</strong> PTR pitched over as it left the rail, from crosswind, rail misalignment and low thrust to weight. For MOCH4 we sized the nylon lugs for 100 lbf of side load and used a 10 ft aluminum T-bar to line up the forward and aft lugs.</p>
             <p><strong>Drawings.</strong> I drew the ejection chamber, launch lugs and engine mount in Siemens NX for manufacturing.</p>
           </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-head">
-          <h2 class="h2">PTR launch day</h2>
-        </div>
-        <div class="frame ratio-wide" style="margin-bottom: 24px">
-          <video controls playsinline preload="none" poster="media/rocket/launch-reel-poster.jpg">
-            <source src="media/rocket/launch-reel.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="gallery">
-          <figure class="span-2">
-            <div class="frame ratio-wide"><img width="1042" height="586" src="media/rocket/launch-clearing-tower.jpg" alt="PTR climbing out of a dust cloud above the desert" loading="lazy" /></div>
-            <figcaption>PTR clearing the tower, April 29, 2023</figcaption>
-          </figure>
-          <figure>
-            <div class="frame ratio-auto"><img width="500" height="850" src="media/rocket/liftoff.jpg" alt="PTR lifting off the launch tower" loading="lazy" /></div>
-            <figcaption>PTR liftoff at FAR</figcaption>
-          </figure>
-          <figure class="span-all">
-            <div class="frame ratio-cinema"><img width="1920" height="1080" src="media/rocket/integration-on-rail.jpg" alt="Team integrating PTR on the launch rail" loading="lazy" /></div>
-            <figcaption>Integrating PTR on the rail</figcaption>
-          </figure>
         </div>
       </section>
 
