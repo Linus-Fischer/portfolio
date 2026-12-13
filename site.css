@@ -364,7 +364,7 @@ a {
   margin-top: 12px;
 }
 
-.caption .meta:last-child {
+.caption .meta:last-child:not(:first-child) {
   text-align: right;
 }
 
