@@ -39,6 +39,8 @@
     if (reduce.matches) {
       v.removeAttribute("autoplay");
       v.pause();
+      // No autoplay, so give the visitor a play button instead of a frozen poster.
+      v.controls = true;
     }
   });
 
@@ -49,7 +51,8 @@
           var v = entry.target;
           if (entry.isIntersecting) {
             var p = v.play();
-            if (p && p.catch) p.catch(function () {});
+            // Phones in low power mode refuse autoplay. Show the controls so the clip can still be played.
+            if (p && p.catch) p.catch(function () { v.controls = true; });
           } else {
             v.pause();
           }
