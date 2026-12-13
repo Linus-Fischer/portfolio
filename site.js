@@ -55,4 +55,11 @@
       io.observe(v);
     });
   }
+
+  // The address is stored reversed so scrapers that read the HTML don't find it.
+  Array.prototype.slice.call(document.querySelectorAll("a[data-mail]")).forEach(function (a) {
+    var addr = a.getAttribute("data-mail").split("").reverse().join("");
+    a.href = "mailto:" + addr;
+    a.removeAttribute("data-mail");
+  });
 })();
